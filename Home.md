@@ -1,0 +1,1 @@
+**[RT-NET](https://www.nitrc.org/projects/rtnet/)** is  a **MATLAB toolbox**  for real-time  source  estimation  using high-density  EEG  (hdEEG).  The toolbox  can  perform  2D  and  3D  source  activity  visualization  and  source-based  neurofeedback experiments.
